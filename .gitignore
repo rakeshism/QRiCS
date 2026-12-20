@@ -1,0 +1,5 @@
+rtdata.txt
+tpdata.txt
+*_output/
+.ipynb_checkpoints/
+__pycache__/
